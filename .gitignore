@@ -1,0 +1,35 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Файлы Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Модели (большие файлы)
+*.h5
+*.keras
+
+# Датасеты (большие папки)
+datasets/
+merged_dataset/
+
+# Отчёты и графики (необязательно, но можно оставить)
+# baseline_plots.png
+# finetuning_plots.png
+# comparison_*.png
+
+# Файлы отчётов
+baseline_report.txt
+finetuning_report.txt
+comparison_report.txt
+
+# IDE
+.vscode/
+.idea/
+
+# Файлы системы
+.DS_Store
+Thumbs.db
